@@ -1,0 +1,205 @@
+{
+  "source": "https://www.nasa.gov/centers-and-facilities/ames/2025-in-review-highlights-from-nasa-in-silicon-valley/",
+  "published": "2025-12-18T11:20:55-05:00",
+  "fetchedAt": "2026-12-04T15:41:25.481Z",
+  "items": [
+    {
+      "id": "from-supercomputers-to-wind-tunnels-nasa-s-road-to-artemis-ii",
+      "title": "From Supercomputers to Wind Tunnels: NASA’s Road to Artemis II",
+      "category": "exploration",
+      "image": "https://images-assets.nasa.gov/image/KSC-20250724-PH-CSH02-0028/KSC-20250724-PH-CSH02-0028~medium.jpg",
+      "alt": "Artemis II SLS rocket in the Vehicle Assembly Building high bay",
+      "caption": "NASA’s Artemis II SLS rocket during integration in the Vehicle Assembly Building high bay at Kennedy Space Center, July 2025.",
+      "credit": "NASA/KSC",
+      "summary": "By combining the technologies of the NASA Advanced Supercomputing facility and Unitary Plan Wind Tunnel at NASA Ames, researchers were able to simulate and model an adjustment to the Space Launch System (SLS) rocket that could improve airflow and stability to the vehicle during the launch of Artemis II . The collaborative effort between researchers is the next step on NASA’s journey to send astronauts to explore the Moon for scientific discovery, economic benefits, and build the foundation for the first crewed missions to Mars.",
+      "link": "https://www.nasa.gov/directorates/esdmd/common-exploration-systems-development-division/space-launch-system/from-supercomputers-to-wind-tunnels-nasas-road-to-artemis-ii/"
+    },
+    {
+      "id": "new-discoveries-in-early-solar-system-samples",
+      "title": "New Discoveries in Early Solar System Samples",
+      "category": "science",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/12/orex-022.webp",
+      "alt": "",
+      "caption": "A microscopic particle of asteroid Bennu, brought to Earth by NASA’s OSIRIS-REx mission, is manipulated under a transmission electron microscope. In order to move the fragment for further analysis, researchers first reinforced it with thin strips of platinum (the “L” shape on the particle’s surface) then welded a tungsten microneedle to it. The asteroid fragment measures 30 micrometers (about one-one thousandth of an inch) across.",
+      "credit": "NASA",
+      "summary": "Researchers at NASA Ames discovered a never-before-seen “gum-like” material in pristine asteroid samples delivered to Earth by NASA’s OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security-Regolith Explorer) spacecraft. The surprising substance was likely formed in the early days of the solar system, as Bennu’s young parent asteroid warmed. Such complex molecules could have provided some of the chemical precursors that helped trigger life on Earth, and finding them in the pristine samples from Bennu is important for scientists studying how life began and whether it exists beyond our planet.",
+      "link": "https://www.nasa.gov/missions/osiris-rex/sugars-gum-stardust-found-in-nasas-asteroid-bennu-samples/"
+    },
+    {
+      "id": "viper-gets-a-ride-to-the-moon-s-south-pole",
+      "title": "VIPER Gets a Ride to the Moon’s South Pole",
+      "category": "exploration",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/09/mk1-viper-render100.jpg",
+      "alt": "This artist’s concept shows Blue Origin’s Blue Moon Mark 1 lander and NASA’s VIPER (Volatiles Investigating Polar Exploration Rover) on the lunar surface.",
+      "caption": "This artist’s concept shows Blue Origin’s Blue Moon Mark 1 lander and NASA’s VIPER (Volatiles Investigating Polar Exploration Rover) on the lunar surface.",
+      "credit": "Credit: Courtesy of Blue Origin",
+      "summary": "NASA’s VIPER (Volatiles Investigating Polar Exploration Rover) will search for volatile resources, such as ice, on the lunar surface and collect science data to support future exploration at the Moon and Mars. As part of the agency’s Artemis campaign, NASA awarded Blue Origin of Kent, Washington, a Commercial Lunar Payload Services task order with an option to deliver a rover to the Moon’s South Pole region. With this new award, Blue Origin will deliver VIPER to the lunar surface in late 2027.",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-blue-origin-to-deliver-viper-rover-to-moons-south-pole/"
+    },
+    {
+      "id": "taking-to-the-skies-to-test-remote-wildfire-response",
+      "title": "Taking to the Skies to Test Remote Wildfire Response",
+      "category": "aeronautics",
+      "image": "https://www.nasa.gov/wp-content/uploads/2023/10/acd25-0024-031.jpg",
+      "alt": "",
+      "caption": "NASA Ames drone team tests the information sharing, airspace management, communication relay, and aircraft deconfliction capabilities of the x-altas drone as it communicates through the Advanced Capabilities for Emergency Response Operations (ACERO) Portable Airspace Management System (PAMS) in Salinas, California in March 2025. This was a part of the project’s first flight demonstration.",
+      "credit": "NASA/Brandon Torres Navarrete",
+      "summary": "NASA researchers are advancing technology that could help fight and monitor wildfires 24 hours a day. NASA’s Advanced Capabilities for Emergency Response Operations ( ACERO ) conducted initial validation of a new, portable system that can provide reliable airspace management under poor visual conditions, one of the biggest barriers for aerial wildland firefighting support.",
+      "link": "https://www.nasa.gov/directorates/armd/aosp/acero-wildfire/"
+    },
+    {
+      "id": "nasa-installs-heat-shield-on-first-private-spacecraft-bound-for-venus",
+      "title": "NASA Installs Heat Shield on First Private Spacecraft Bound for Venus",
+      "category": "exploration",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/02/acd24-0185-029.jpg",
+      "alt": "",
+      "caption": "Engineers at NASA’s Ames Research Center in California’s Silicon Valley, Eli Hiss, left, and Bohdan Wesely complete a fit check of the two halves of a space capsule that will study the clouds of Venus for signs of life. Led by Rocket Lab of Long Beach, California, it will be the first private mission to the planet.",
+      "credit": "NASA/Brandon Torres Navarrete",
+      "summary": "NASA helps the commercial space endeavor succeed by providing expertise in thermal protection of small spacecraft. NASA Ames teams work with private companies to turn NASA materials into solutions, such as the heat shield tailor-made for a spacecraft destined for Venus , supporting growth of the new space economy. Invented at NASA Ames, NASA’s Heatshield for Extreme Entry Environment Technology covers the bottom of the space capsule that will study the clouds of Venus for signs of life during the first private mission to the planet. This mission is led by Rocket Lab of Long Beach, California, and their partners at the Massachusetts Institute of Technology in Cambridge.",
+      "link": "https://www.nasa.gov/general/nasa-helps-emerging-space-companies-take-the-heat/"
+    },
+    {
+      "id": "artemis-astronauts-orion-leadership-visit-nasa-ames",
+      "title": "Artemis Astronauts & Orion Leadership Visit NASA Ames",
+      "category": "exploration",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/04/acd25-0023-026.jpg",
+      "alt": "Two astronauts in blue jumpsuits stand at the left of the image, listening to a man speaking on the right side of the image. People and equipment fill the background.",
+      "caption": "Astronauts Victor Glover and Christina Koch tour the Arc Jet Facility at NASA’s Ames Research Center, learning more about the testing equipment’s capabilities to analyze thermal protection systems from George Raiche, thermophysics facilities branch chief at Ames.",
+      "credit": "NASA/Donald Richey",
+      "summary": "Artemis II astronauts Christina Koch and Victor Glover, along with Orion leaders Debbie Korth, deputy program manager, and Luis Saucedo, deputy crew and service module manager, visited NASA Ames facilities that support the Orion program to celebrate the achievements of employees. Ames facilities were used to develop and test Orion’s thermal protection system and analyze the Artemis I heat shield after its successful return to Earth.",
+      "link": "https://www.nasa.gov/centers-and-facilities/ames/artemis-astronauts-and-orion-leadership-visit-nasa-ames/"
+    },
+    {
+      "id": "curiosity-mars-rover-uncovers-subsurface-clues-to-the-planet-s-evolution",
+      "title": "Curiosity Mars Rover Uncovers Subsurface Clues to the Planet’s Evolution",
+      "category": "science",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/04/1-pia26554-curiosity-surveys-the-ubajara-sampling-site-4-figure-a.jpg",
+      "alt": "An image of Mars shows rocks and small sand dunes, with a larger mountain range in the background. Two wheel tracks in the foreground show Curiosity rover's path before it captured the image.",
+      "caption": "NASA’s Curiosity Mars rover sees its tracks receding into the distance at a site nicknamed “Ubajara” on April 30, 2023. This site is where Curiosity made the discovery of siderite, a mineral that may help explain the fate of the planet’s thicker ancient atmosphere.",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "summary": "NASA’s Curiosity Mars rover helped shed new light on what happened to the planet’s ancient atmosphere. Researchers have long believed that Mars once had a thick, carbon dioxide-rich atmosphere and liquid water on the planet’s surface. That carbon dioxide and water should have reacted with Martian rocks to create carbonate minerals, but previous investigations haven’t found expected amounts of carbonate on the planet’s surface. Curiosity used onboard instruments to study powdered Martian rock samples from the subsurface of the planet, finding the presence of siderite , an iron carbonate mineral, within the sulfate-rich rocky layers of Mount Sharp in Mars’ Gale Crater.",
+      "link": "https://www.nasa.gov/centers-and-facilities/ames/nasas-curiosity-rover-may-have-solved-mars-missing-carbonate-mystery/"
+    },
+    {
+      "id": "managing-satellite-traffic-in-orbit",
+      "title": "Managing Satellite Traffic in Orbit",
+      "category": "technology",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/03/starling-1-5-overhead-sunrise-v05.jpg",
+      "alt": "Illustrated image of four satellites orbiting Earth as the sun rises over the planet's horizon.",
+      "caption": "The Starling swarm’s extended mission tested advanced autonomous maneuvering capabilities.",
+      "credit": "NASA/Daniel Rutter",
+      "summary": "Managed at NASA Ames, the Starling mission, in collaboration with SpaceX’s Starlink constellation, successfully demonstrated autonomous coordination between spacecraft to improve space traffic management in low Earth orbit. The extended mission, called Starling 1.5, tested how satellite swarms can share maneuver responsibilities and respond more quickly to avoid collisions without relying on time-consuming ground-based communication. This approach aims to streamline space traffic coordination as orbital congestion increases, enabling faster, safer, and more efficient satellite operations.",
+      "link": "https://www.nasa.gov/centers-and-facilities/ames/nasa-starling-and-spacex-starlink-improve-space-traffic-coordination/"
+    },
+    {
+      "id": "proven-true-a-companion-star-to-betelgeuse",
+      "title": "Proven True: A Companion Star to Betelgeuse",
+      "category": "science",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/c-betelgeuse-20241209-466-16bit-cc2-crop-12x.png",
+      "alt": "",
+      "caption": "An image of Betelgeuse, the yellow-red star, and the signature of its close companion, the faint blue object.",
+      "credit": "Data: NASA/JPL/NOIRlab. Visualization: NOIRLAB.",
+      "summary": "Researchers validated a century-old hypothesis that there’s an orbiting companion star to Betelgeuse, the 10th brightest star in our night sky. Steve Howell, a senior research scientist at Ames, used both the ground-based Gemini North telescope in Hawai’i and a special, high-resolution camera built by NASA to directly observe the close companion to Betelgeuse. This discovery may explain why other similar red supergiant stars undergo periodic changes in their brightness on the scale of many years.",
+      "link": "https://www.nasa.gov/science-research/astrophysics/nasa-scientist-finds-predicted-companion-star-to-betelgeuse/"
+    },
+    {
+      "id": "space-fermented-foods-make-vital-nutrients",
+      "title": "Space-Fermented Foods Make Vital Nutrients",
+      "category": "biology",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/03/iss072e616434.jpg",
+      "alt": "Astronaut Suni Williams floats on the International Space Station, posing next to the BioNutrients experiment packs.",
+      "caption": "NASA astronaut and Expedition 72 Commander Suni Williams displays a set of BioNutrients production packs during an experiment aboard the International Space Station. The experiment uses engineered yeast to produce nutrients and vitamins to support future astronaut health.",
+      "credit": "NASA",
+      "summary": "NASA’s BioNutrients experiments are helping us better understand the shelf stability of nutrients essential to support astronaut health during future long-duration deep space exploration, such as missions to the Moon and Mars. The project uses microorganisms to make familiar fermented foods, such as yogurt, and includes specific types and amounts of nutrients that crew will be able to consume in the future. The first experiment tested the performance of a biomanufacturing system for almost six years aboard the International Space Station. The latest experiment launched to the station in August.",
+      "link": "https://www.nasa.gov/general/what-is-bionutrients/"
+    },
+    {
+      "id": "enabling-satellite-swarms-for-future-astronauts",
+      "title": "Enabling Satellite Swarms for Future Astronauts",
+      "category": "technology",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/02/acd24-0190-018.jpg",
+      "alt": "A man stands in front of a computer server and gestures towards the racks and cables.",
+      "caption": "Caleb Adams, Distributed Spacecraft Autonomy project manager, monitors testing alongside the test racks containing 100 spacecraft computers at NASA’s Ames Research Center in California’s Silicon Valley. The DSA project develops and demonstrates software to enhance multi-spacecraft mission adaptability, efficiently allocate tasks between spacecraft using ad-hoc networking, and enable human-swarm commanding of distributed space missions.",
+      "credit": "NASA/Brandon Torres Navarrete",
+      "summary": "NASA Ames’ Distributed Spacecraft Autonomy (DSA) project tested software that enables swarms of satellites to make decisions and adapt to changing conditions with minimal human intervention. By distributing decision-making autonomy across multiple spacecraft, the system allows satellites to coordinate tasks, optimize scientific observations, and respond to challenges in real time while freeing human explorers to focus on critical tasks. The technology was first demonstrated in space aboard the Starling mission, showcasing how autonomous swarms can enhance mission efficiency and resilience.",
+      "link": "https://www.nasa.gov/centers-and-facilities/ames/what-is-nasas-distributed-spacecraft-autonomy/"
+    },
+    {
+      "id": "exploring-remotely-piloted-aircraft-in-u-s-airspace",
+      "title": "Exploring Remotely Piloted Aircraft in U.S. Airspace",
+      "category": "aeronautics",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/08/acd25-132-006.jpg",
+      "alt": "NASA researchers stand in front of a floor-to-ceiling monitor displaying live flight data during a flight test of a Bell 206 helicopter.",
+      "caption": "NASA researchers Matt Gregory, right, Arwa Awiess, center, and Andrew Guion discuss live flight data being ingested at the Mission Visualization and Research Control Center (MVRCC) at NASA’s Ames Research Center on Aug. 21, 2025.",
+      "credit": "NASA/Brandon Torres Navarrete",
+      "summary": "NASA Ames and its partners tested a tool for remotely piloted aircraft that could enable operators to transport people and goods more efficiently within urban areas. Building on this effort, NASA’s Air Traffic Management eXploration Project (ATM-X) supported Wisk Aero in a flight test to evaluate a ground-based radar developed by Collins Aerospace to detect and avoid other aircraft – with the goal of helping air traffic controllers manage increased flight activity for new entrants while maintaining safety across the national airspace.",
+      "link": "https://www.nasa.gov/aeronautics/nasa-partners-push-forward-with-remotely-piloted-airspace-integration/"
+    },
+    {
+      "id": "pushing-the-boundaries-of-autonomous-cargo-drones",
+      "title": "Pushing the Boundaries of Autonomous Cargo Drones",
+      "category": "aeronautics",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/09/acd25-0074-007.jpg",
+      "alt": "",
+      "caption": "Christopher Bryant shows the simulated vehicle as part of the Federal Uncrewed Aircraft System Service Supplier Synthesis Effort (FUSE) live flight simulation in the Verification and Validation (V&V) lab in N210.",
+      "credit": "NASA/Donald Richey",
+      "summary": "NASA partnered with the Department of War in a live flight demonstration showcasing how drones can successfully fly without their operators being able to see them, a concept known as beyond visual line of sight. Cargo drones successfully carried payloads more than 75 miles across North Dakota in tests designed to demonstrate that the aircraft could operate safely even in complex, shared airspace.",
+      "link": "https://www.nasa.gov/centers-and-facilities/ames/nasa-war-department-partnership-tests-boundaries-of-autonomous-drone-operations/"
+    },
+    {
+      "id": "advancing-mixed-reality-for-pilot-training",
+      "title": "Advancing Mixed Reality for Pilot Training",
+      "category": "aeronautics",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/acd25-0061-018.jpg",
+      "alt": "A pilot, Damien Hischier, of the National Test Pilot School dons virtual reality goggles inside a Virtual Motion Simulator at NASA's Ames Research Center.",
+      "caption": "Damian Hischier of the National Test Pilot School in Mojave, California, takes part in testing of a virtual reality-infused pilot simulation in the Vertical Motion Simulator (VMS) at NASA’s Ames Research Center in California’s Silicon Valley on May 30, 2025.",
+      "credit": "NASA/Brandon Torres Navarrete",
+      "summary": "A NASA research project is accelerating alternatives to conventional flight simulator training, using mixed reality systems that combines physical simulators with virtual reality headsets to train pilots. The agency invited a dozen pilots to NASA Ames to participate in a study to test how a mixed-reality flight simulation would perform in the world’s largest flight simulator for the first time. The technology could reduce costs and allow for a smaller footprint while training pilots on next-generation aircraft.",
+      "link": "https://www.nasa.gov/aeronautics/nasa-tests-mixed-reality-sim-in-vertical-motion-simulator/"
+    },
+    {
+      "id": "flies-and-fly-food-for-space-station-dna-studies",
+      "title": "Flies and Fly Food for Space Station DNA Studies",
+      "category": "biology",
+      "image": "https://www.nasa.gov/wp-content/uploads/2018/03/acd15-0177-013_v2.jpg",
+      "alt": "The Vented Fly Box (VFB) holds and safely transports vials containing flies and fly food.",
+      "caption": "The Vented Fly Box holds and safely transports vials containing flies and fly food. It includes environmental sensors that monitor temperature and relative humidity.",
+      "credit": "NASA/Dominic Hart",
+      "summary": "New technology for housing and supporting fruit flies is enabling new research on the effects of space travel on the human body. Through a Space Act Agreement between NASA and Axiom Space, the Vented Fly Box contained fruit flies (Drosophila melanogaster) launched aboard a SpaceX Dragon spacecraft from NASA’s Kennedy Space Center in Florida. Because humans and fruit flies share a lot of similar genetic code, they squeeze a lot of scientific value into a conveniently small, light package.",
+      "link": "https://www.nasa.gov/missions/station/iss-research/nasa-provides-hardware-for-space-station-dna-repair-experiment/"
+    },
+    {
+      "id": "studying-antibiotic-resistant-bacteria-in-space",
+      "title": "Studying Antibiotic-Resistant Bacteria in Space",
+      "category": "biology",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/02/iss071e041625large.jpg",
+      "alt": "Astronaut Jeanette Epps is shown squeezing a pipette into bacteria samples onboard the International Space Station.",
+      "caption": "Astronaut Jeanette Epps extracts DNA samples from bacteria colonies for genomic analysis aboard the International Space Station’s Harmony module.",
+      "credit": "NASA",
+      "summary": "New studies aboard the International Space Station are advancing the detection of antibiotic-resistant bacteria , thus improving the health safety not only of astronauts but patients back on Earth. Future astronauts visiting the Moon or Mars will need to rely on a pre-determined supply of antibiotics in case of illness, and ensuring those antibiotics remain effective is an important safety measure for future missions. Infections caused by antibiotic-resistant bacteria can be difficult or impossible to treat, making antibiotic resistance a leading cause of death worldwide and a global health concern.",
+      "link": "https://www.nasa.gov/missions/station/nasa-sends-experiment-to-space-to-study-antibiotic-resistant-bacteria/"
+    },
+    {
+      "id": "happy-third-anniversary-to-biosentinel-deep-space-mission",
+      "title": "Happy Third Anniversary to BioSentinel Deep Space Mission!",
+      "category": "biology",
+      "image": "https://www.nasa.gov/wp-content/uploads/2023/03/biosentinel_1920x1080.png",
+      "alt": "Illustration of the BioSentinel spacecraft, flying past the Moon with the CubeSat's solar arrays fully deployed, facing the Sun.",
+      "caption": "NASA’s BioSentinel – a shoebox-sized CubeSat – is travelling far from Earth. But that also means it’s closer than ever to being the first long-duration biology experiment in deep space. ​",
+      "credit": "NASA/Daniel Rutter",
+      "summary": "The BioSentinel mission , currently orbiting the Sun more than 48 million miles from Earth, celebrated three years in deep space after launching aboard NASA’s Artemis I in 2022. BioSentinel, managed at NASA Ames, continues to collect valuable information for scientists trying to understand how solar radiation storms move through space and where their effects – and potential impacts on life beyond Earth – are most intense.",
+      "link": "https://www.nasa.gov/centers-and-facilities/ames/what-is-biosentinel/"
+    },
+    {
+      "id": "astrobee-partners-to-advance-space-robotics",
+      "title": "Astrobee Partners to Advance Space Robotics",
+      "category": "technology",
+      "image": "https://images-assets.nasa.gov/image/iss073e0098595/iss073e0098595~large.jpg",
+      "alt": "NASA astronaut and Expedition 73 Flight Engineer Anne McClain shows off a pair of Astrobee robotic free-flyers inside the International Space Station's Kibo laboratory. Ground controllers were monitoring the cube-shaped, toaster-sized devices as they autonomously performed docking maneuvers using multi-resolution scanning units installed earlier by McClain.",
+      "caption": "NASA astronaut Anne McClain poses with Astrobee robots Bumble (left) and Honey during their latest in orbit activity in May, 2025",
+      "credit": "NASA",
+      "summary": "NASA is working with Arkisys, Inc., of Los Alamitos, California, to sustain the Astrobee robotic platform aboard the International Space Station. NASA launched the Astrobee mission to the space station in 2018. Since then, the free-flying robots have marked multiple first-in-space milestones for robots working alongside astronauts. As the agency returns astronauts to the Moon, robotic helpers like Astrobee could one day take over routine maintenance tasks and support future spacecraft at the Moon and Mars without relying on humans for continuous operation.",
+      "link": "https://www.nasa.gov/image-article/nasas-astrobee-robots-advance-through-strategic-partnership/"
+    }
+  ]
+}
